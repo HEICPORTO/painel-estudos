@@ -1,4 +1,201 @@
-{"atualizado":"2026-12-25T13:00:00Z","itens":[
-{"titulo":"Inscrições abertas para os cursos gratuitos EAD de Engenharia de Software, Inteligência Artificial e Ciência de Dados","link":"https://www.horabrasil.com.br/2026/12/23/comecam-hoje-as-inscricoes-para-os-cursos-gratuitos-ead-de-engenharia-de-software-inteligencia-artificial-e-ciencia-de-dados/","data":"2026-12-23","fonte":"Hora Brasil","area":"IA"},
-{"titulo":"USP oferece 10 mil vagas em cursos gratuitos online de inteligência artificial com certificado","link":"https://www.horabrasil.com.br/2026/12/21/usp-oferece-10-mil-vagas-em-cursos-gratuitos-online-de-inteligencia-artificial-com-certificado/","data":"2026-12-21","fonte":"Hora Brasil","area":"IA"}
-]}
+{
+ "atualizado": "2026-12-25T18:29:40Z",
+ "itens": [
+  {
+   "titulo": "Começam hoje as inscrições para os cursos gratuitos EAD de Engenharia de Software, Inteligência Artificial e Ciência de Dados",
+   "link": "https://www.horabrasil.com.br/2026/12/23/comecam-hoje-as-inscricoes-para-os-cursos-gratuitos-ead-de-engenharia-de-software-inteligencia-artificial-e-ciencia-de-dados/",
+   "data": "2026-12-23",
+   "fonte": "Hora Brasil",
+   "area": "Análise de Dados"
+  },
+  {
+   "titulo": "Camada Semântica Para Agentes de IA – O Guia Prático",
+   "link": "https://blog.dsacademy.com.br/camada-semantica-para-agentes-de-ia-o-guia-pratico/",
+   "data": "2026-12-23",
+   "fonte": "Blog DSA (artigos)",
+   "area": "IA"
+  },
+  {
+   "titulo": "USP oferece 10 mil vagas em cursos gratuitos online de inteligência artificial com certificado",
+   "link": "https://www.horabrasil.com.br/2026/12/21/usp-oferece-10-mil-vagas-em-cursos-gratuitos-online-de-inteligencia-artificial-com-certificado/",
+   "data": "2026-12-21",
+   "fonte": "Hora Brasil",
+   "area": "IA"
+  },
+  {
+   "titulo": "ESALQ USP abre inscrições para curso gratuito e totalmente online sobre Python para Análise de Dados e oferece certificado",
+   "link": "https://www.horabrasil.com.br/2026/12/20/esalq-usp-abre-inscricoes-para-curso-gratuito-e-totalmente-online-sobre-python-para-analise-de-dados-e-oferece-certificado/",
+   "data": "2026-12-20",
+   "fonte": "Hora Brasil",
+   "area": "Python"
+  },
+  {
+   "titulo": "UFMT seleciona graduados que querem fazer cursos EAD gratuitos de Engenharia de Software, Inteligência Artificial e Ciência de Dados",
+   "link": "https://infoeducacao.com.br/ufmt-seleciona-graduados-que-querem-fazer-curso-ead-gratuito-de-engenharia-de-software-inteligencia-artificial-e-ciencia-de-dados/",
+   "data": "2026-12-20",
+   "fonte": "InfoEducação",
+   "area": "Análise de Dados"
+  },
+  {
+   "titulo": "USP oferece mil vagas em curso gratuito online com Python e inteligência artificial",
+   "link": "https://www.horabrasil.com.br/2026/12/17/usp-oferece-mil-vagas-em-curso-gratuito-online-com-python-e-inteligencia-artificial/",
+   "data": "2026-12-17",
+   "fonte": "Hora Brasil",
+   "area": "Python"
+  },
+  {
+   "titulo": "USP abre 5 mil vagas em curso gratuito de inteligência artificial aplicada à saúde e segurança do trabalho",
+   "link": "https://www.horabrasil.com.br/2026/12/17/usp-abre-5-mil-vagas-em-curso-gratuito-de-inteligencia-artificial-aplicada-a-saude-e-seguranca-do-trabalho/",
+   "data": "2026-12-17",
+   "fonte": "Hora Brasil",
+   "area": "IA"
+  },
+  {
+   "titulo": "E-book Guia Prático de Criptografia na Era da IA Para Profissionais de Dados",
+   "link": "https://blog.dsacademy.com.br/e-book-guia-pratico-de-criptografia-na-era-da-ia-para-profissionais-de-dados/",
+   "data": "2026-12-17",
+   "fonte": "Blog DSA (artigos)",
+   "area": "Análise de Dados"
+  },
+  {
+   "titulo": "USP abre 5 mil vagas em curso gratuito online de inteligência artificial generativa",
+   "link": "https://www.horabrasil.com.br/2026/12/16/usp-abre-5-mil-vagas-em-curso-gratuito-online-de-inteligencia-artificial-generativa/",
+   "data": "2026-12-16",
+   "fonte": "Hora Brasil",
+   "area": "IA"
+  },
+  {
+   "titulo": "USP oferece 5 mil vagas em curso gratuito online de inteligência artificial para professores",
+   "link": "https://www.horabrasil.com.br/2026/12/16/usp-oferece-5-mil-vagas-em-curso-gratuito-online-de-inteligencia-artificial-para-professores/",
+   "data": "2026-12-16",
+   "fonte": "Hora Brasil",
+   "area": "IA"
+  },
+  {
+   "titulo": "Bradesco oferece 5 mil bolsas para curso gratuito online de inteligência artificial",
+   "link": "https://www.horabrasil.com.br/2026/12/14/bradesco-oferece-5-mil-bolsas-para-curso-gratuito-online-de-inteligencia-artificial/",
+   "data": "2026-12-14",
+   "fonte": "Hora Brasil",
+   "area": "IA"
+  },
+  {
+   "titulo": "Organizando as Funções na Engenharia de IA",
+   "link": "https://blog.dsacademy.com.br/organizando-as-funcoes-na-engenharia-de-ia/",
+   "data": "2026-12-14",
+   "fonte": "Blog DSA (artigos)",
+   "area": "IA"
+  },
+  {
+   "titulo": "Por Que a Engenharia de Dados Se Tornou Estratégica na Era da Inteligência Artificial?",
+   "link": "https://blog.dsacademy.com.br/por-que-a-engenharia-de-dados-se-tornou-estrategica-na-era-da-inteligencia-artificial/",
+   "data": "2026-12-08",
+   "fonte": "Blog DSA (artigos)",
+   "area": "Engenharia de Dados"
+  },
+  {
+   "titulo": "Começam hoje as inscrições para o curso gratuito online da USP sobre IA Generativa",
+   "link": "https://infoeducacao.com.br/comecam-hoje-as-inscricoes-para-o-curso-gratuito-online-da-usp-sobre-ia-generativa/",
+   "data": "2026-12-07",
+   "fonte": "InfoEducação",
+   "area": "IA"
+  },
+  {
+   "titulo": "Falta de Profissionais de IA Atrasa Projetos em Mais da Metade das Empresas Brasileiras, Aponta Pesquisa",
+   "link": "https://blog.dsacademy.com.br/falta-de-profissionais-de-ia-atrasa-projetos-em-mais-da-metade-das-empresas-brasileiras-aponta-pesquisa/",
+   "data": "2026-12-07",
+   "fonte": "Blog DSA (artigos)",
+   "area": "IA"
+  },
+  {
+   "titulo": "Do Data Warehouse aos Agentes de IA: O Papel do Modelo Dimensional, do Modelo Semântico e do Motor Semântico",
+   "link": "https://blog.dsacademy.com.br/do-data-warehouse-aos-agentes-de-ia-o-papel-do-modelo-dimensional-do-modelo-semantico-e-do-motor-semantico/",
+   "data": "2026-12-04",
+   "fonte": "Blog DSA (artigos)",
+   "area": "Engenharia de Dados"
+  },
+  {
+   "titulo": "USP abre inscrições para curso online e gratuito sobre Python para Análise de Dados, que será ofertado em 2027",
+   "link": "https://infoeducacao.com.br/usp-abre-inscricoes-para-curso-online-e-gratuito-sobre-python-para-analise-de-dados-que-sera-ofertado-em-2027/",
+   "data": "2026-12-01",
+   "fonte": "InfoEducação",
+   "area": "Python"
+  },
+  {
+   "titulo": "Bônus: Guia de Testes A/B Para Cientistas de Dados",
+   "link": "https://blog.dsacademy.com.br/bonus-guia-de-testes-a-b-para-cientistas-de-dados/",
+   "data": "2026-12-01",
+   "fonte": "Blog DSA (artigos)",
+   "area": "Análise de Dados"
+  },
+  {
+   "titulo": "DXC oferece curso gratuito de inteligência artificial para aprender a criar agentes",
+   "link": "https://www.horabrasil.com.br/2026/11/30/dxc-oferece-curso-gratuito-de-inteligencia-artificial-para-aprender-a-criar-agentes/",
+   "data": "2026-11-30",
+   "fonte": "Hora Brasil",
+   "area": "IA"
+  },
+  {
+   "titulo": "Python grátis: veja onde fazer cursos online para iniciantes em programação",
+   "link": "https://www.horabrasil.com.br/2026/11/27/python-gratis-veja-onde-fazer-cursos-online-para-iniciantes-em-programacao/",
+   "data": "2026-11-27",
+   "fonte": "Hora Brasil",
+   "area": "Python"
+  },
+  {
+   "titulo": "MBA USP/Esalq abre minicurso online e gratuito sobre IA na educação",
+   "link": "https://infoeducacao.com.br/mba-usp-esalq-abre-minicurso-online-e-gratuito-sobre-ia-na-educacao/",
+   "data": "2026-11-27",
+   "fonte": "InfoEducação",
+   "area": "IA"
+  },
+  {
+   "titulo": "Perspectivas 2027 em Dados, IA e Software: O Que Estudar, Como Se Preparar e Onde Estão as Oportunidades?",
+   "link": "https://blog.dsacademy.com.br/perspectivas-2027-em-dados-ia-e-software-o-que-estudar-como-se-preparar-e-onde-estao-as-oportunidades/",
+   "data": "2026-11-27",
+   "fonte": "Blog DSA (artigos)",
+   "area": "Análise de Dados"
+  },
+  {
+   "titulo": "Novo Curso de Bônus: Data Agent Skills na Prática – Especializando Agentes de IA Para Dados e Automação",
+   "link": "https://blog.dsacademy.com.br/novo-curso-de-bonus-data-agent-skills-na-pratica-especializando-agentes-de-ia-para-dados-e-automacao/",
+   "data": "2026-11-27",
+   "fonte": "Blog DSA (artigos)",
+   "area": "Análise de Dados"
+  },
+  {
+   "titulo": "Pós-Graduação em Engenharia de Banco de Dados",
+   "link": "https://blog.dsacademy.com.br/pos-graduacao-em-engenharia-de-banco-de-dados/",
+   "data": "2026-11-26",
+   "fonte": "Blog DSA (artigos)",
+   "area": "SQL e Banco"
+  },
+  {
+   "titulo": "7 Habilidades Essenciais Para Desenvolver Sua Carreira na Era da Inteligência Artificial",
+   "link": "https://blog.dsacademy.com.br/7-habilidades-essenciais-para-desenvolver-sua-carreira-na-era-da-inteligencia-artificial/",
+   "data": "2026-11-25",
+   "fonte": "Blog DSA (artigos)",
+   "area": "IA"
+  },
+  {
+   "titulo": "Novo Módulo Gratuito de Empreendedorismo e Criação de Produtos de Software com Agentes de IA",
+   "link": "https://blog.dsacademy.com.br/novo-modulo-gratuito-de-empreendedorismo-e-criacao-de-produtos-de-software-com-agentes-de-ia/",
+   "data": "2026-11-25",
+   "fonte": "Blog DSA (artigos)",
+   "area": "IA"
+  },
+  {
+   "titulo": "Novo Bônus: Testes A/B Para Cientistas de Dados",
+   "link": "https://blog.dsacademy.com.br/novo-bonus-testes-a-b-para-cientistas-de-dados/",
+   "data": "2026-11-24",
+   "fonte": "Blog DSA (artigos)",
+   "area": "Análise de Dados"
+  },
+  {
+   "titulo": "IFRS abre vagas gratuitas em 11 cursos online sobre Programação e oferece certificado",
+   "link": "https://infoeducacao.com.br/ifrs-abre-vagas-gratuitas-em-11-cursos-online-sobre-programacao-e-oferece-certificado/",
+   "data": "2026-11-15",
+   "fonte": "InfoEducação",
+   "area": "Programação"
+  }
+ ]
+}
