@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dash de Estudos Aprofundados</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b0f17'/><path d='M7 23V15M16 23V8M25 23V12' stroke='%232dd4bf' stroke-width='4' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <h1>Dash de Estudos Aprofundados</h1>
+    <p>Análise de Dados <span aria-hidden="true">→</span> Engenharia de Dados</p>
+  </div>
+  <nav role="tablist">
+    <button data-aba="estudos" class="ativo">Estudos</button>
+    <button data-aba="quiz">Perguntas</button>
+    <button data-aba="noticias">Cursos grátis</button>
+  </nav>
+</header>
+
+<main>
+  <section id="estudos" class="aba ativa">
+    <div class="resumo" id="resumo"></div>
+    <div class="grade">
+      <div class="coluna">
+        <article class="cartao destaque">
+          <div class="linha">
+            <h2>Plano de hoje</h2>
+            <select id="ritmo" aria-label="Ritmo de estudo">
+              <option value="auto">Ritmo automático</option>
+              <option value="ferias">Férias (3h)</option>
+              <option value="letivo">Período letivo (1h)</option>
+            </select>
+          </div>
+          <div id="plano"></div>
+        </article>
+        <article class="cartao">
+          <h2>Minhas tarefas</h2>
+          <form id="form-tarefa">
+            <input id="tarefa-texto" placeholder="Nova tarefa de estudo" required maxlength="140">
+            <input id="tarefa-data" type="date" aria-label="Prazo">
+            <button class="btn">Adicionar</button>
+          </form>
+          <ul id="tarefas" class="lista"></ul>
+        </article>
+        <article class="cartao">
+          <h2>Foco</h2>
+          <div class="timer" id="timer">25:00</div>
+          <div class="botoes">
+            <button class="btn" id="timer-iniciar">Iniciar</button>
+            <button class="btn sec" data-min="25">25 min</button>
+            <button class="btn sec" data-min="50">50 min</button>
+            <button class="btn sec" data-min="5">Pausa 5</button>
+          </div>
+        </article>
+        <article class="cartao">
+          <h2>Desempenho no quiz</h2>
+          <div id="desempenho"></div>
+        </article>
+        <article class="cartao">
+          <h2>Backup</h2>
+          <p class="nota">O progresso fica salvo neste navegador. Exporte de vez em quando, ou para levar a outro aparelho.</p>
+          <div class="botoes">
+            <button class="btn sec" id="exportar">Exportar</button>
+            <label class="btn sec">Importar<input type="file" id="importar" accept=".json" hidden></label>
+          </div>
+        </article>
+      </div>
+      <div class="coluna">
+        <div id="trilhas"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz" class="aba">
+    <div id="quiz-area"></div>
+  </section>
+
+  <section id="noticias" class="aba">
+    <article class="cartao">
+      <div class="linha">
+        <h2>Novidades</h2>
+        <span class="nota" id="atualizado"></span>
+      </div>
+      <p class="nota">Buscadas automaticamente todo dia. Confirme prazo, preço e requisitos na página de origem.</p>
+      <div class="filtros" id="filtros"></div>
+      <ul id="lista-noticias" class="lista"></ul>
+    </article>
+    <article class="cartao">
+      <h2>Sempre disponíveis</h2>
+      <div id="catalogo" class="catalogo"></div>
+    </article>
+  </section>
+</main>
+
+<script src="dados.js"></script>
+<script src="perguntas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
