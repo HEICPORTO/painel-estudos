@@ -157,6 +157,20 @@
   .mock.refri .mapa i.w{background:#B8861B}
   .mock.refri .mapa i.r{background:#A33A3A}
 
+  h3.grupo{font:700 24px var(--display);margin:0 0 22px;color:var(--tag)}
+  .projetos + h3.grupo{margin-top:56px}
+  .projeto .abrir{margin:0 0 18px;font-weight:600}
+  .mock.app{background:#0B1622;color:#DCE7F2}
+  .mock.app .t{font:800 17px var(--display);color:#7CC4FF}
+  .mock.app .st{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .mock.app .st div{border:1px solid #23384F;border-radius:8px;padding:8px;font-size:11px;color:#8FA6BE}
+  .mock.app .st strong{display:block;font-size:18px;color:#F4B740}
+  .mock.app .row{display:flex;justify-content:space-between;border-bottom:1px solid #16283C;padding:5px 0;font-size:12px;color:#8FA6BE}
+  .mock.app .row .ok{color:#4ADE80}
+  .mock.app .row .al{color:#F4B740}
+  .cursos{margin:40px 0 0;color:var(--muted)}
+  .cursos b{color:var(--paper)}
+
   /* MOMENTOS */
   .momentos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px}
   .momentos figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
@@ -278,13 +292,93 @@
         <ul><li>Planejamento e Controle de Manutenção</li><li>Programação semanal de equipes</li><li>Indicadores de manutenção (MTBF, MTTR, disponibilidade)</li><li>Eletromecânica industrial</li></ul>
       </div>
     </div>
+    <p class="cursos"><b>Cursos concluídos:</b> Python 3, Mundo 1 (Curso em Vídeo) · Excel e Lógica de Programação (Curso em Vídeo) · Power BI (Santander Open Academy) · AI Fluency e Claude 101 (Claude Academy)</p>
   </div>
 </section>
 
 <section class="bloco" id="projetos">
   <div class="wrap">
-    <h2>Projetos em destaque</h2>
-    <p class="lead">Sistemas que construí para resolver problemas de pessoas reais.</p>
+    <h2>Projetos</h2>
+    <p class="lead">Ferramentas que desenvolvi, ou ajudei a desenvolver, para resolver problemas reais.</p>
+
+    <h3 class="grupo">No trabalho</h3>
+    <div class="projetos">
+
+      <article class="projeto">
+        <div class="tela" aria-hidden="true">
+          <img src="refrigeratto.jpg" alt="Tela inicial do RefrigerATTO com indicadores e gráficos (dados ilustrativos)">
+        </div>
+        <div class="corpo">
+          <p class="tipo">Ferramenta interna, PCM ATTO Sementes</p>
+          <h3>RefrigerATTO</h3>
+          <p>Painel de monitoramento das máquinas de refrigeração das câmaras frias, usado pela equipe na programação semanal para decidir onde atuar primeiro. Desenvolvido em parceria com um especialista de manutenção, com apoio de IA.</p>
+          <ul class="feito">
+            <li>Disponibilidade por máquina e por câmara, comparada com a meta</li>
+            <li>Central de alarmes com histórico classificado</li>
+            <li>Máquinas sem comunicação e paradas em aberto</li>
+            <li>Temperatura e umidade por câmara</li>
+            <li>Cálculos pesados feitos no servidor com cache, para carregar rápido mesmo com milhares de registros</li>
+          </ul>
+          <div class="stack"><span>Google Apps Script</span><span>Google Sheets</span><span>Google Forms</span><span>Indicadores MTBF/MTTR</span></div>
+        </div>
+      </article>
+
+      <article class="projeto">
+        <div class="tela" aria-hidden="true">
+          <img src="conferencia.jpg" alt="Tela de conferência geral do sistema de estoque de adubo e ração">
+        </div>
+        <div class="corpo">
+          <p class="tipo">Ferramenta interna, ATTO Sementes</p>
+          <h3>Conferência de Estoque de Adubo e Ração</h3>
+          <p>Aplicação para celular que substituiu a conferência feita manualmente em planilha.</p>
+          <ul class="feito">
+            <li>Conferência de pátio, produtos e silos</li>
+            <li>Registro de fotos e controle de entradas e retiradas</li>
+            <li>Análise de divergências com tolerância definida</li>
+            <li>Alertas por e-mail e rascunho salvo no aparelho</li>
+          </ul>
+          <div class="stack"><span>Google Apps Script</span><span>HTML/CSS</span><span>JavaScript</span><span>Google Sheets</span></div>
+        </div>
+      </article>
+
+      <article class="projeto">
+        <div class="tela"><img src="estoque.jpg" alt="Painel de Estoque com indicadores de ruptura e excesso (dados ilustrativos)"></div>
+        <div class="corpo">
+          <p class="tipo">Ferramenta interna, PCM ATTO Sementes</p>
+          <h3>Painel de Estoque Integrado</h3>
+          <p>Painel para agilizar requisições de materiais e mostrar, de forma rápida, o que está abaixo do mínimo, acima do máximo ou sem estoque.</p>
+          <ul class="feito">
+            <li>Três setores no mesmo painel: PCM, PCI e Ração e Adubo</li>
+            <li>Indicadores de ruptura e excesso que filtram a tabela com um clique</li>
+            <li>Resumo por família e agrupamento, busca por vários termos e filtro de itens em estoque</li>
+            <li>Histórico de cada material nas OS e requisições</li>
+            <li>Código orientado a objetos, dados compactados e cache no navegador para carregar rápido</li>
+            <li>Exportação da posição de estoque para planilha</li>
+          </ul>
+          <div class="stack"><span>Google Apps Script</span><span>JavaScript (POO)</span><span>Tailwind CSS</span><span>Google Sheets</span></div>
+        </div>
+      </article>
+
+      <article class="projeto">
+        <div class="tela" aria-hidden="true">
+          <img src="programacao.jpg" alt="Visão geral do dashboard de programação do PCM (dados ilustrativos)">
+        </div>
+        <div class="corpo">
+          <p class="tipo">Ferramenta interna, PCM ATTO Sementes · apoio no desenvolvimento</p>
+          <h3>Dashboard de Programação e HH</h3>
+          <p>Painel que reúne a programação semanal, os apontamentos de horas e os dados do GATEC.</p>
+          <ul class="feito">
+            <li>Ordens executadas, impedidas e não executadas por área e colaborador</li>
+            <li>Evolução semanal e reprogramações</li>
+            <li>Exportação em PDF</li>
+          </ul>
+          <div class="stack"><span>Google Apps Script</span><span>Chart.js</span><span>Google Sheets</span></div>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="grupo">Pessoais e faculdade</h3>
     <div class="projetos">
 
       <article class="projeto">
@@ -332,43 +426,6 @@
             <li>Exportação para Excel por filtro</li>
           </ul>
           <div class="stack"><span>Google Apps Script</span><span>Google Sheets</span><span>Three.js</span><span>SheetJS</span></div>
-        </div>
-      </article>
-
-      <article class="projeto">
-        <div class="tela" aria-hidden="true">
-          <img src="refrigeratto.jpg" alt="Tela inicial do RefrigerATTO com indicadores e gráficos (dados ilustrativos)">
-        </div>
-        <div class="corpo">
-          <p class="tipo">Ferramenta interna, PCM ATTO Sementes</p>
-          <h3>RefrigerATTO</h3>
-          <p>Painel de monitoramento das máquinas de refrigeração das câmaras frias, usado pela equipe na programação semanal para decidir onde atuar primeiro.</p>
-          <ul class="feito">
-            <li>Disponibilidade por máquina e por câmara, comparada com a meta</li>
-            <li>Central de alarmes com histórico classificado</li>
-            <li>Máquinas sem comunicação e paradas em aberto</li>
-            <li>Temperatura e umidade por câmara</li>
-            <li>Cálculos pesados feitos no servidor com cache, para carregar rápido mesmo com milhares de registros</li>
-          </ul>
-          <div class="stack"><span>Google Apps Script</span><span>Google Sheets</span><span>Google Forms</span><span>Indicadores MTBF/MTTR</span></div>
-        </div>
-      </article>
-
-      <article class="projeto">
-        <div class="tela"><img src="estoque.jpg" alt="Painel de Estoque com indicadores de ruptura e excesso (dados ilustrativos)"></div>
-        <div class="corpo">
-          <p class="tipo">Ferramenta interna, PCM ATTO Sementes</p>
-          <h3>Painel de Estoque Integrado</h3>
-          <p>Painel para agilizar requisições de materiais e mostrar, de forma rápida, o que está abaixo do mínimo, acima do máximo ou sem estoque.</p>
-          <ul class="feito">
-            <li>Três setores no mesmo painel: PCM, PCI e Ração e Adubo</li>
-            <li>Indicadores de ruptura e excesso que filtram a tabela com um clique</li>
-            <li>Resumo por família e agrupamento, busca por vários termos e filtro de itens em estoque</li>
-            <li>Histórico de cada material nas OS e requisições</li>
-            <li>Código orientado a objetos, dados compactados e cache no navegador para carregar rápido</li>
-            <li>Exportação da posição de estoque para planilha</li>
-          </ul>
-          <div class="stack"><span>Google Apps Script</span><span>JavaScript (POO)</span><span>Tailwind CSS</span><span>Google Sheets</span></div>
         </div>
       </article>
 
