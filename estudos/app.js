@@ -256,7 +256,7 @@ area.addEventListener("click", ev=>{
 });
 
 /* ---------- cursos grátis ---------- */
-const REMOTO = "https://raw.githubusercontent.com/HEICPORTO/HEICPORTO.github.io/main/estudos/noticias.json";
+const REMOTO = "https://raw.githubusercontent.com/HEICPORTO/painel-estudos/main/estudos/noticias.json";
 let noticias = [], filtro = "Todas";
 function desenharNoticias(){
   const areas = ["Todas", ...new Set(noticias.map(n=>n.area))];
